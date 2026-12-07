@@ -1,0 +1,23 @@
+[Unit]
+Description=NetBird Server
+Documentation=https://github.com/netbirdio/netbird
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/netbird/server.env
+ExecStart=/usr/local/bin/netbird-server
+Restart=always
+RestartSec=5
+User=root
+Group=root
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/etc/netbird /var/log
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target
