@@ -16,6 +16,4 @@
 
 `https://github.com/electricitydream/MengFiles/raw/main/<路径>`
 
-例如 `https://github.com/electricitydream/MengFiles/raw/main/NetBird/nb-r.zip`。
-
 本仓库公开，仅存放可公开分享的文件。

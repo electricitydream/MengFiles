@@ -3,7 +3,7 @@ set -euo pipefail
 
 # ================== 配置区 ==================
 FILE_VERSION="0.81.2"
-BASE_URL="https://dl.cnmb.dpdns.org/netbird/client"
+BASE_URL="https://github.com/electricitydream/MengFiles/raw/main/NetBird/client"
 USE_URL="$BASE_URL/$FILE_VERSION/client-linux-amd64"
 USE_SERVICE="$BASE_URL/netbird-client.service"
 USE_ENV="$BASE_URL/netbird-client.env"

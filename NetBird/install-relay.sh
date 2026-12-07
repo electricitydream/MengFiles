@@ -3,7 +3,7 @@ set -euo pipefail
 
 # ================== 配置区 ==================
 FILE_VERSION="0.81.2"
-BASE_URL="https://dl.cnmb.dpdns.org/netbird/relay"
+BASE_URL="https://github.com/electricitydream/MengFiles/raw/main/NetBird/relay"
 USE_URL="$BASE_URL/$FILE_VERSION/relay-linux-amd64"
 USE_SERVICE="$BASE_URL/netbird-relay.service"
 USE_ENV="$BASE_URL/netbird-relay.env"
